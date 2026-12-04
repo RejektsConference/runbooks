@@ -1,4 +1,4 @@
-# Marketing
+# Marketing / Social Media
 
 ## General Tasks
 
@@ -6,7 +6,31 @@
 * Send out emails to promote the event
 * Interact with anyone posting about Rejekts.
 * Report on marketing efforts regularly.
-* Create digital assets as needed.
+
+## Resources
+
+* [Design assets](https://github.com/RejektsConference/Design)
+* [Website source repo](https://github.com/RejektsConference/website)
+
+## Onboarding
+
+Reach out to the Steering Committee and request access to the following:
+
+* Access to the "Social Media" vault in 1Password
+* Be added as a "Content Admin" on the LinkedIn page
+
+<details>
+<summary>Instructions for Steering Committee</summary>
+
+1. Access the 1Password account via web browser (not mobile App)
+2. Navigate to the "Social Media" vault and select the "Manage" button
+3. Enter the email address of the new member
+   1. They will need to accept the invitation to join the 1Password account
+   2. Once they have accepted the invitation, you will then need to accept them gaining access to the vault (this will come as an email)
+4. Navigate to the [LinkedIn page settings](https://www.linkedin.com/company/87211099/admin/settings/manage-admins/) and select "Add Admin"
+5. Search for the person (they must be following the page) and select "Content Admin"
+
+</details>
 
 ## Important Dates
 
